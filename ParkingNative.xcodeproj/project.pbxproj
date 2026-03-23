@@ -1,0 +1,470 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		46A4C6584EEDC85936BD7952 /* ImageProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = C062FDBE5F9F9868C761A676 /* ImageProcessor.swift */; };
+		4A3340EDC7F3FEE7ABD71AC6 /* AlignmentModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FB06CB63F7A7425106D153C /* AlignmentModel.swift */; };
+		55CC181E3607BD3637AADAE0 /* CharModel7.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C9B1575C1E88290627C4E73 /* CharModel7.swift */; };
+		60F3AD110156186B956F52D4 /* SecureCredentialStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2353421F83ADC5E9CB658CB2 /* SecureCredentialStore.swift */; };
+		63DB483455C14FEC79E20259 /* Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDBEF1FFAE0DE33E465A2375 /* Utils.swift */; };
+		676628C12E669BCC40C206D2 /* CharModelBusiness.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1DCF46EE8C87D13F09BA486 /* CharModelBusiness.swift */; };
+		78F6C8C83D2B635B452047EE /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587385122B65535BE68F495C /* SceneDelegate.swift */; };
+		87131F06CBE7FFAE922433F8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 37A2B0938604ADA4C218F10C /* Assets.xcassets */; };
+		8E35528A10B8CF295762324E /* CharModel8.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE662F32FEEEEB6D3B63301E /* CharModel8.swift */; };
+		95DEEF1659185E17892B416B /* PlateClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 279C7D85C9E81010F1973586 /* PlateClassifier.swift */; };
+		98FDCA6591471B65D5282508 /* SharedWebViewConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = D26FD487FD554FE2CE37787B /* SharedWebViewConfig.swift */; };
+		99AAE450D222230E3EBF277E /* DomainValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0DEA881ABDFDD422E12A7BB /* DomainValidator.swift */; };
+		A3EAEB41FF56AA2EF64A358A /* CookieBackup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F515EC12473171C821010DE /* CookieBackup.swift */; };
+		B5B3C70142D6EFB3B16E51DF /* Pods_ParkingNative.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CEEFEAFF68EF3254B3EC9581 /* Pods_ParkingNative.framework */; };
+		B9F534E5CFAAB3EDFA5A64CF /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28BD1205B5C53AAA38946D5E /* LoginViewController.swift */; };
+		C47C36C6715BA268F2B9EC37 /* DetectionOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7654FE1F5F1588DD9310FA2 /* DetectionOverlayView.swift */; };
+		C79B299CB792FA8A5A8958BB /* PlateRecognitionPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F24EFDA40CFADD6FAE128B2 /* PlateRecognitionPipeline.swift */; };
+		D3DF43A9C401948558ED9EE6 /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB71A2934FB1F372B79ADE37 /* MainViewController.swift */; };
+		D538DA82990A6BB4A7CE07B0 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03DF5C52B3E9396079BFB048 /* AppDelegate.swift */; };
+		EE00602FA86FBFD6CAA0D681 /* DHDetectionModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E33E4DE35F34FD91D9A6D816 /* DHDetectionModel.swift */; };
+		EE655FE8146AE8129FCE31AC /* Models in Resources */ = {isa = PBXBuildFile; fileRef = 1059610C2506726A72BB5C50 /* Models */; };
+		F3E78CC01F04311787C5A04A /* Environment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E7C61A5879EA897347647EF /* Environment.swift */; };
+		FD6233214A8CD5AD9CF2DE7A /* WebViewBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = D87642017402BAC5EFD4CC18 /* WebViewBridge.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		03DF5C52B3E9396079BFB048 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		0B3A09972235C37C0395905F /* Pods-ParkingNative.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ParkingNative.debug.xcconfig"; path = "Target Support Files/Pods-ParkingNative/Pods-ParkingNative.debug.xcconfig"; sourceTree = "<group>"; };
+		0C9B1575C1E88290627C4E73 /* CharModel7.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharModel7.swift; sourceTree = "<group>"; };
+		1059610C2506726A72BB5C50 /* Models */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Models; path = ParkingNative/Models; sourceTree = SOURCE_ROOT; };
+		1E7C61A5879EA897347647EF /* Environment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Environment.swift; sourceTree = "<group>"; };
+		2353421F83ADC5E9CB658CB2 /* SecureCredentialStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecureCredentialStore.swift; sourceTree = "<group>"; };
+		279C7D85C9E81010F1973586 /* PlateClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlateClassifier.swift; sourceTree = "<group>"; };
+		28BD1205B5C53AAA38946D5E /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		37A2B0938604ADA4C218F10C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		587385122B65535BE68F495C /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		9F24EFDA40CFADD6FAE128B2 /* PlateRecognitionPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlateRecognitionPipeline.swift; sourceTree = "<group>"; };
+		9F515EC12473171C821010DE /* CookieBackup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookieBackup.swift; sourceTree = "<group>"; };
+		9FB06CB63F7A7425106D153C /* AlignmentModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlignmentModel.swift; sourceTree = "<group>"; };
+		AB71A2934FB1F372B79ADE37 /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
+		ADC9E48445ABDD82FA0ABF65 /* Pods-ParkingNative.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ParkingNative.release.xcconfig"; path = "Target Support Files/Pods-ParkingNative/Pods-ParkingNative.release.xcconfig"; sourceTree = "<group>"; };
+		B0DEA881ABDFDD422E12A7BB /* DomainValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainValidator.swift; sourceTree = "<group>"; };
+		BE662F32FEEEEB6D3B63301E /* CharModel8.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharModel8.swift; sourceTree = "<group>"; };
+		C062FDBE5F9F9868C761A676 /* ImageProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageProcessor.swift; sourceTree = "<group>"; };
+		C1DCF46EE8C87D13F09BA486 /* CharModelBusiness.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharModelBusiness.swift; sourceTree = "<group>"; };
+		C7654FE1F5F1588DD9310FA2 /* DetectionOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetectionOverlayView.swift; sourceTree = "<group>"; };
+		CEEFEAFF68EF3254B3EC9581 /* Pods_ParkingNative.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ParkingNative.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D1498F0A4A033835067EFC97 /* ParkingNative.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ParkingNative.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D26FD487FD554FE2CE37787B /* SharedWebViewConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedWebViewConfig.swift; sourceTree = "<group>"; };
+		D87642017402BAC5EFD4CC18 /* WebViewBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewBridge.swift; sourceTree = "<group>"; };
+		E26598C167997C2324B7C2C2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E33E4DE35F34FD91D9A6D816 /* DHDetectionModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DHDetectionModel.swift; sourceTree = "<group>"; };
+		EDBEF1FFAE0DE33E465A2375 /* Utils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utils.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4B7DE7958DE73F71FB7C878A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5B3C70142D6EFB3B16E51DF /* Pods_ParkingNative.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4AC9E80A22573A63102D6EEE /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CEEFEAFF68EF3254B3EC9581 /* Pods_ParkingNative.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4C9F3549F138CDD74D65CC39 = {
+			isa = PBXGroup;
+			children = (
+				F7AA07FD592594C5FBCF9211 /* ParkingNative */,
+				CE45D14DDE9AF68D8C70A429 /* Products */,
+				94F5A427B7CDAEDA9F8E5509 /* Pods */,
+				4AC9E80A22573A63102D6EEE /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		94F5A427B7CDAEDA9F8E5509 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				0B3A09972235C37C0395905F /* Pods-ParkingNative.debug.xcconfig */,
+				ADC9E48445ABDD82FA0ABF65 /* Pods-ParkingNative.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		CE45D14DDE9AF68D8C70A429 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D1498F0A4A033835067EFC97 /* ParkingNative.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F7AA07FD592594C5FBCF9211 /* ParkingNative */ = {
+			isa = PBXGroup;
+			children = (
+				9FB06CB63F7A7425106D153C /* AlignmentModel.swift */,
+				03DF5C52B3E9396079BFB048 /* AppDelegate.swift */,
+				37A2B0938604ADA4C218F10C /* Assets.xcassets */,
+				0C9B1575C1E88290627C4E73 /* CharModel7.swift */,
+				BE662F32FEEEEB6D3B63301E /* CharModel8.swift */,
+				C1DCF46EE8C87D13F09BA486 /* CharModelBusiness.swift */,
+				9F515EC12473171C821010DE /* CookieBackup.swift */,
+				C7654FE1F5F1588DD9310FA2 /* DetectionOverlayView.swift */,
+				E33E4DE35F34FD91D9A6D816 /* DHDetectionModel.swift */,
+				B0DEA881ABDFDD422E12A7BB /* DomainValidator.swift */,
+				1E7C61A5879EA897347647EF /* Environment.swift */,
+				C062FDBE5F9F9868C761A676 /* ImageProcessor.swift */,
+				E26598C167997C2324B7C2C2 /* Info.plist */,
+				28BD1205B5C53AAA38946D5E /* LoginViewController.swift */,
+				AB71A2934FB1F372B79ADE37 /* MainViewController.swift */,
+				1059610C2506726A72BB5C50 /* Models */,
+				279C7D85C9E81010F1973586 /* PlateClassifier.swift */,
+				9F24EFDA40CFADD6FAE128B2 /* PlateRecognitionPipeline.swift */,
+				587385122B65535BE68F495C /* SceneDelegate.swift */,
+				2353421F83ADC5E9CB658CB2 /* SecureCredentialStore.swift */,
+				D26FD487FD554FE2CE37787B /* SharedWebViewConfig.swift */,
+				EDBEF1FFAE0DE33E465A2375 /* Utils.swift */,
+				D87642017402BAC5EFD4CC18 /* WebViewBridge.swift */,
+			);
+			path = ParkingNative;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1AA0AD7ED82F2975BFCA80ED /* ParkingNative */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8EDFF1B29C87934BCAE440DD /* Build configuration list for PBXNativeTarget "ParkingNative" */;
+			buildPhases = (
+				9B98BA87815D456F1ED6CE31 /* [CP] Check Pods Manifest.lock */,
+				D61A57AC292B179DA5763F03 /* Sources */,
+				C9D7E66353CD20281C7B0FDE /* Resources */,
+				4B7DE7958DE73F71FB7C878A /* Frameworks */,
+				4A0FBBC72647A361188ADEC3 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ParkingNative;
+			productName = ParkingNative;
+			productReference = D1498F0A4A033835067EFC97 /* ParkingNative.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2CF1E27256D5FDD29390D944 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 4233B29891D80EC511322331 /* Build configuration list for PBXProject "ParkingNative" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4C9F3549F138CDD74D65CC39;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CE45D14DDE9AF68D8C70A429 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1AA0AD7ED82F2975BFCA80ED /* ParkingNative */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C9D7E66353CD20281C7B0FDE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87131F06CBE7FFAE922433F8 /* Assets.xcassets in Resources */,
+				EE655FE8146AE8129FCE31AC /* Models in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		4A0FBBC72647A361188ADEC3 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ParkingNative/Pods-ParkingNative-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ParkingNative/Pods-ParkingNative-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ParkingNative/Pods-ParkingNative-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		9B98BA87815D456F1ED6CE31 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ParkingNative-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D61A57AC292B179DA5763F03 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A3340EDC7F3FEE7ABD71AC6 /* AlignmentModel.swift in Sources */,
+				D538DA82990A6BB4A7CE07B0 /* AppDelegate.swift in Sources */,
+				55CC181E3607BD3637AADAE0 /* CharModel7.swift in Sources */,
+				8E35528A10B8CF295762324E /* CharModel8.swift in Sources */,
+				676628C12E669BCC40C206D2 /* CharModelBusiness.swift in Sources */,
+				A3EAEB41FF56AA2EF64A358A /* CookieBackup.swift in Sources */,
+				EE00602FA86FBFD6CAA0D681 /* DHDetectionModel.swift in Sources */,
+				C47C36C6715BA268F2B9EC37 /* DetectionOverlayView.swift in Sources */,
+				99AAE450D222230E3EBF277E /* DomainValidator.swift in Sources */,
+				F3E78CC01F04311787C5A04A /* Environment.swift in Sources */,
+				46A4C6584EEDC85936BD7952 /* ImageProcessor.swift in Sources */,
+				B9F534E5CFAAB3EDFA5A64CF /* LoginViewController.swift in Sources */,
+				D3DF43A9C401948558ED9EE6 /* MainViewController.swift in Sources */,
+				95DEEF1659185E17892B416B /* PlateClassifier.swift in Sources */,
+				C79B299CB792FA8A5A8958BB /* PlateRecognitionPipeline.swift in Sources */,
+				78F6C8C83D2B635B452047EE /* SceneDelegate.swift in Sources */,
+				60F3AD110156186B956F52D4 /* SecureCredentialStore.swift in Sources */,
+				98FDCA6591471B65D5282508 /* SharedWebViewConfig.swift in Sources */,
+				63DB483455C14FEC79E20259 /* Utils.swift in Sources */,
+				FD6233214A8CD5AD9CF2DE7A /* WebViewBridge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		240E9E3F1CE86E5F9AC36447 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = ParkingNative/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A373445BFFBBDA8A208B64C3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0B3A09972235C37C0395905F /* Pods-ParkingNative.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2H5K438PVS;
+				INFOPLIST_FILE = ParkingNative/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_SWIFT_FLAGS = "$(inherited) -DDEBUG";
+				PRODUCT_BUNDLE_IDENTIFIER = com.inogard.parking;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CDAC3CFD903D3093C2E01CA2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = ParkingNative/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E4E18D37452B8F51AEC48136 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = ADC9E48445ABDD82FA0ABF65 /* Pods-ParkingNative.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2H5K438PVS;
+				INFOPLIST_FILE = ParkingNative/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_SWIFT_FLAGS = "$(inherited)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.inogard.parking;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4233B29891D80EC511322331 /* Build configuration list for PBXProject "ParkingNative" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				240E9E3F1CE86E5F9AC36447 /* Debug */,
+				CDAC3CFD903D3093C2E01CA2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8EDFF1B29C87934BCAE440DD /* Build configuration list for PBXNativeTarget "ParkingNative" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A373445BFFBBDA8A208B64C3 /* Debug */,
+				E4E18D37452B8F51AEC48136 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2CF1E27256D5FDD29390D944 /* Project object */;
+}
